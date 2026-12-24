@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Парковая скамейка — 3D-демонстрация</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js"></script>
+</head>
+<body>
+  <main>
+    <h1>Парковая скамейка</h1>
+    <p>Скамейка с деревянными планками коричневого цвета и чёрными металлическими опорами с подлокотниками.</p>
+
+    <model-viewer id="viewer" src="models/object.glb" alt="3D-модель парковой скамейки"
+      camera-controls auto-rotate touch-action="pan-y" shadow-intensity="1"
+      camera-orbit="30deg 70deg auto"></model-viewer>
+
+    <div class="buttons">
+      <button id="rotate" type="button">Выключить вращение</button>
+      <button id="reset" type="button">Сбросить вид</button>
+    </div>
+    <p class="hint">Вращение: мышь или палец. Масштаб: колесо мыши или два пальца.</p>
+
+    <section class="info">
+      <figure>
+        <img src="images/photo.jpg" alt="Исходное фото скамейки">
+        <figcaption>Исходное фото</figcaption>
+      </figure>
+      <div>
+        <h2>Размеры по заданию</h2>
+        <ul>
+          <li>Габариты: 180 × 60 × 85 см</li>
+          <li>Высота сиденья: 45 см</li>
+          <li>Глубина сиденья: 45 см</li>
+          <li>Спинка над сиденьем: 40 см</li>
+          <li>Планки: 180 × 7 × 3 см</li>
+          <li>Толщина опор: около 5 см</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
